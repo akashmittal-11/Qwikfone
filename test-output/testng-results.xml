@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-13T14:57:17 IST" name="Default suite" finished-at="2026-05-13T14:57:31 IST" duration-ms="13895">
+    <groups>
+    </groups>
+    <test started-at="2026-05-13T14:57:17 IST" name="Default test" finished-at="2026-05-13T14:57:31 IST" duration-ms="13895">
+      <class name="tests.ProductPage">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:tests.ProductPage@10683d9d]" started-at="2026-05-13T14:57:17 IST" name="launchBrowser" finished-at="2026-05-13T14:57:21 IST" duration-ms="3555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="selectProductSpecifications()[pri:0, instance:tests.ProductPage@10683d9d]" started-at="2026-05-13T14:57:21 IST" name="selectProductSpecifications" finished-at="2026-05-13T14:57:31 IST" duration-ms="10126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectProductSpecifications -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.ProductPage@10683d9d]" started-at="2026-05-13T14:57:31 IST" name="closeBrowser" finished-at="2026-05-13T14:57:31 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- tests.ProductPage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
