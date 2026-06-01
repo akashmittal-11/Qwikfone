@@ -74,7 +74,7 @@ public class HomePageObjects extends AbstractComponents {
 	By button = By.xpath("//p[text()='Find More Deals']");
 			
 	
-	@FindBy(xpath = "//a//p[text()='Find More Deals']")
+	@FindBy(css =  ".gp-inline-flex span")
 	List<WebElement> findMoreDealsBtn;
 	
 	public void clickOnFindMoreDealsButton(String buttonName) {
@@ -97,9 +97,10 @@ public class HomePageObjects extends AbstractComponents {
 					
 		WebElement element = findMoreDealsBtn.get(i);
 		waitForWebElementToAppear(element);
-		waitForWebElementToClickable(element);
 		Actions actions = new Actions(driver);
 		actions.scrollToElement(element).perform();
+		waitForWebElementToClickable(element);
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 		element.click();
 
 }
@@ -109,6 +110,8 @@ public class HomePageObjects extends AbstractComponents {
 	public void clickOnGotItButton() {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		if(gotItBtn.isDisplayed()) {
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
+			waitForWebElementToClickable(gotItBtn);
 			gotItBtn.click();
 		}
 

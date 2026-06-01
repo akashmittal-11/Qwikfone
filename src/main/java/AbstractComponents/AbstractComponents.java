@@ -26,7 +26,7 @@ public class AbstractComponents {
 		wait.until(ExpectedConditions.visibilityOf(findby));
 	}
 	public void waitForWebElementToClickable(WebElement ele) {
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 		wait.until(ExpectedConditions.elementToBeClickable(ele));
 		
 	}
