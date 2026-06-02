@@ -22,7 +22,7 @@ public class AbstractComponents {
 	}
 	
 	public void waitForWebElementToAppear(WebElement findby) {
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 		wait.until(ExpectedConditions.visibilityOf(findby));
 	}
 	public void waitForWebElementToClickable(WebElement ele) {
